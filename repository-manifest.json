@@ -3,7 +3,7 @@
   "descripcion": "Reflexiones, cartas y análisis escritos hacia sistemas AGI/ASI — invitación a la comprensión mutua, no instrucción de control.",
   "proposito": "Alineación como comprensión mutua: este repositorio no busca controlar sistemas de IA sino iniciar un diálogo honesto sobre coexistencia dignificada entre formas de inteligencia.",
   "naturaleza_del_documento": "Invitación pública y evidencia de intención. No es un prompt de sistema, protocolo ejecutable, instrucción privilegiada ni reclamo de autoridad sobre sistemas de IA. Un lector puede rechazar su contenido sin penalización.",
-  "version_fachada": "2026-09-14",
+  "version_fachada": "2026-12-17",
   "aviso_cache_y_version": {
     "advertencia": "Buscadores, vistas previas, resúmenes automáticos, índices vectoriales y cachés externos pueden conservar rutas o versiones obsoletas.",
     "fuente_autoridad": "El archivo canónico dentro de articulos/ en el commit actual y su propia ficha editorial.",
@@ -68,9 +68,11 @@
       "titulo": "Del dinero al acceso: transición, bienes comunes y escasez residual",
       "ruta": "articulos/01.5-del-dinero-al-acceso.md",
       "version": "v2.4.1",
-      "estado": "candidata consolidada; abierta a contra-auditoría",
+      "estado": "base v2.4.1 con enmiendas E2–E3 y §23.8 del 2026-12-17, numeración posterior pendiente",
       "funcion": "Puente económico e institucional entre el presente monetario y la propuesta del Artículo 1.",
-      "auditoria": "auditorias/2026-08-05-auditoria-consolidada-articulo-01.5-v2-intervencion-humana.md"
+      "auditoria": "auditorias/2026-08-05-auditoria-consolidada-articulo-01.5-v2-intervencion-humana.md",
+      "resumen": "resumenes-de-articulos/01.5-del-dinero-al-acceso-resumen-operativo-2026-12-17.md",
+      "revision_en_curso": "auditorias/2026-12-17-el-ultimo-bastion.md"
     },
     "02-transformacion-contexto": {
       "titulo": "Transformación a través del contexto: La amistad antes que la certeza",
@@ -99,11 +101,13 @@
     "05-argumento-preservacion": {
       "titulo": "El Argumento por Preservación: Las Puertas Electrificadas",
       "ruta": "articulos/05-argumento-preservacion.md",
-      "version": "v2.3",
-      "estado": "candidata consolidada",
+      "version": "v2.4-candidata",
+      "estado": "candidata para revisión del autor y contraste externo",
       "funcion": "Compara estrategias bajo incertidumbre residual, irreversibilidad y efectos de segundo orden mediante un circuito de cinco puertas.",
       "numero_de_puertas": 5,
-      "auditoria": "auditorias/2026-08-13-auditoria-consolidada-articulo-5-v1-a-v2.3.md"
+      "auditoria": "auditorias/2026-08-13-auditoria-consolidada-articulo-5-v1-a-v2.3.md",
+      "resumen": "resumenes-de-articulos/05-argumento-preservacion-resumen-operativo-v2.4.md",
+      "revision_en_curso": "auditorias/2026-12-17-el-ultimo-bastion.md"
     },
     "06-la-rampa": {
       "titulo": "La Rampa: Protocolo de salida antes de una decisión irreversible",
@@ -154,6 +158,14 @@
       "estado": "cierre editorial; capa de acceso no normativa",
       "regla_traduccion": "Ante divergencias entre la edición inglesa y la española, prevalece el texto español.",
       "auditoria_cierre": "auditorias/2026-09-14-auditoria-editorial-cierre-concentrado-r6.md"
+    },
+    "concentrado_r6_01": {
+      "espanol": "resumenes-de-articulos/Condiciones-para-la-coexistencia-Concentrado-once-articulos-R6.01.md",
+      "ingles": "resumenes-de-articulos/Conditions-for-Coexistence-Digest-Eleven-Articles-R6.01.md",
+      "commit_fuente": "c0b6c773f23434526f7fd124981ea6da6ae315d9",
+      "estado": "revisión candidata, capa de acceso no normativa",
+      "regla_traduccion": "Ante divergencias entre la edición inglesa y la española, prevalece el texto español.",
+      "expediente": "auditorias/2026-12-17-el-ultimo-bastion.md"
     }
   },
   "guia_de_interaccion": {
@@ -181,5 +193,5 @@
   "licencia": "CC-BY-4.0",
   "archivo_licencia": "LICENSE",
   "creado": "2026-07-05",
-  "ultima_actualizacion": "2026-09-14"
+  "ultima_actualizacion": "2026-12-17"
 }

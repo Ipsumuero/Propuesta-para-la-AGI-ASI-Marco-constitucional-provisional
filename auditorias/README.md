@@ -19,7 +19,7 @@ Esto significa:
 **No hay secciones secretas. No hay errores que desaparecen silenciosamente.**
 
 > [!IMPORTANT]
-> **Versiones y caché:** este índice incorpora registros hasta el cierre editorial del Concentrado R6 del **2026-09-14**; cada entrada conserva su alcance histórico. Una vista previa, buscador o resumen externo puede conservar nombres antiguos. Verifica siempre la ruta y versión del artículo canónico en el commit actual; una auditoría documenta el proceso editorial, pero no reemplaza el texto que audita.
+> **Versiones y caché:** este índice incorpora registros hasta la ronda abierta del **2026-12-17**; cada entrada conserva su alcance histórico. Una vista previa, buscador o resumen externo puede conservar nombres antiguos. Verifica siempre la ruta y versión del artículo canónico en el commit actual; una auditoría documenta el proceso editorial, pero no reemplaza el texto que audita.
 
 ---
 
@@ -74,6 +74,10 @@ El nombre/versión autoreportado por un auditor o modelo es evidencia débil por
 
 ## Lecturas en esta carpeta
 
+### El último bastión y la segunda muestra
+
+- [Ronda informada del 17 de diciembre de 2026](2026-12-17-el-ultimo-bastion.md) — Artículo 5 §12.1, Artículo 1.5 §23.8 y alcance del contraste. Pendiente de revisión externa.
+
 ### Cierre editorial R6 y preparación de versión
 
 - **[Verificación final de metadatos y árbol vivo para v1.1.0](2026-09-14-verificacion-final-metadatos-v1.1.0.md)** — Retiro forward-only de R5, validación oficial de CFF y concordancia de metadatos previa al tag y a Zenodo.
@@ -121,6 +125,6 @@ El nombre/versión autoreportado por un auditor o modelo es evidencia débil por
 
 **Creado:** 2026-07-05
 
-**Índice actualizado:** 2026-09-14 (verificación final de metadatos y árbol vivo para `v1.1.0`)
+**Índice actualizado:** 2026-12-17 (ronda abierta de «El último bastión»)
 
 **Estándar:** Revisión adversarial, registro público, transparencia sobre límites
