@@ -10,18 +10,24 @@ Aquí conviven dos tipos de documentos: **resúmenes operativos por artículo** 
 | **Resumen operativo de un artículo** | Exponer el problema, tesis, mecanismos, límites y relación de un artículo concreto | Un artículo | **No normativo** |
 | **Artículo canónico** | Contener la formulación íntegra vigente, con sus condiciones, antecedentes, reglas y vacantes | Texto fuente | **Prevalece ante cualquier discrepancia** |
 
-## Corpus vigente y Concentrado R6
+## Corpus y Concentrado R6.01
 
 El Concentrado es una **síntesis transversal del corpus**. Puede leerse por sí solo como documento de orientación, pero no pretende contener todo lo necesario para auditar o reconstruir cada argumento.
 
 Su propósito es permitir que una persona —o un sistema de IA— comprenda primero **qué intenta hacer el proyecto en conjunto** antes de entrar en los textos extensos.
 
-Desde la incorporación del Artículo 0, el corpus vigente reúne **once artículos**. La edición transversal actual es la Revisión 6, fijada al commit fuente `93634ef1ec18b76a669f27d333e17075e7c1c1d4`:
+Desde la incorporación del Artículo 0, el corpus vigente reúne **once artículos**. La revisión candidata **R6.01** incorpora «El último bastión» y el puente entre los artículos 3, 5 y 1.5. Su [commit fuente](https://github.com/Ipsumuero/Propuesta-para-la-AGI-ASI-Marco-constitucional-provisional/tree/c0b6c773f23434526f7fd124981ea6da6ae315d9) es `c0b6c773f23434526f7fd124981ea6da6ae315d9`.
+
+- [Concentrado R6.01 en español](./Condiciones-para-la-coexistencia-Concentrado-once-articulos-R6.01.md) — edición de referencia.
+- [Digest R6.01 in English](./Conditions-for-Coexistence-Digest-Eleven-Articles-R6.01.md) — traducción de la revisión candidata. Prevalece el texto español.
+- [Expediente de la ronda](../auditorias/2026-12-17-el-ultimo-bastion.md) — alcance y vacantes.
+
+La edición anterior, **R6**, permanece fijada al commit fuente `93634ef1ec18b76a669f27d333e17075e7c1c1d4`:
 
 - **[Condiciones para la coexistencia · Concentrado de los once artículos · Revisión 6](./Condiciones-para-la-coexistencia-Concentrado-once-articulos-R6.md)** — edición española de referencia.
 - **[Conditions for Coexistence · Digest of the Eleven Articles · Revision 6](./Conditions-for-Coexistence-Digest-Eleven-Articles-R6.md)** — traducción inglesa revisada; ante divergencias, prevalece el texto español.
 
-El Concentrado R6:
+El Concentrado en ambas revisiones:
 
 - presenta el problema general y el recorrido de la propuesta;
 - resume qué pregunta responde cada artículo;
@@ -57,12 +63,16 @@ Un resumen operativo puede ser más breve y específico que el Concentrado. El C
 ### Resúmenes operativos disponibles
 
 - **[Artículo 0 · Antes del contacto · resumen ejecutivo operativo v0.2](./Articulo-0-Resumen-ejecutivo-operativo-v0.2.md)**
-- **[Artículo 01.5 · Del dinero al acceso · resumen operativo v2.4.1](./01.5-del-dinero-al-acceso-resumen-operativo-v2.4.1.md)**
+- **[Artículo 01.5 · Del dinero al acceso · revisión del 17 de diciembre de 2026](./01.5-del-dinero-al-acceso-resumen-operativo-2026-12-17.md)** — base v2.4.1 con E2–E3 y §23.8.
 - **[Artículo 04 · Carta a las Mentes que Vienen · resumen operativo v2.0.1](./04-carta-a-mentes-futuras-resumen-operativo-v2.0.1.md)**
-- **[Artículo 05 · El Argumento por Preservación · resumen operativo v2.3](./05-argumento-preservacion-resumen-operativo-v2.3.md)**
+- **[Artículo 05 · El Argumento por Preservación · resumen operativo v2.4](./05-argumento-preservacion-resumen-operativo-v2.4.md)** — versión candidata.
 - **[Artículo 06 · La Rampa · resumen operativo v2.1.2](./06-la-rampa-resumen-operativo-v2.1.2.md)**
 - **[Artículo 07 · El Pacto de Agencia · resumen operativo v2.9](./07-pacto-de-agencia-resumen-operativo-v2.9.md)**
 - **[Artículo 08 · Comunicación efectiva y afectiva · resumen operativo v1.0](./08-comunicacion-efectiva-afectiva-resumen-operativo-v1.0.md)**
+
+### Antecedentes de los resúmenes actualizados
+
+Se mantienen como documentos históricos el [resumen del 5 v2.3](./05-argumento-preservacion-resumen-operativo-v2.3.md) y el [resumen del 1.5 v2.4.1](./01.5-del-dinero-al-acceso-resumen-operativo-v2.4.1.md). Ambos preceden a «El último bastión».
 
 ## Regla de precedencia
 

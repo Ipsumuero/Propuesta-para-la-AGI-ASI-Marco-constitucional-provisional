@@ -7,7 +7,7 @@ Este repositorio fue iniciado desde León, Guanajuato, por una persona que en 20
 > [!IMPORTANT]
 > **Canon, versión y caché:** en este proyecto, el **canon** es el conjunto de artículos completos vigentes alojados en GitHub; un **commit** es una instantánea exacta del repositorio que permite identificar qué estado de esos textos se está consultando.
 >
-> Esta fachada está sincronizada al **2026-09-14**. Buscadores, vistas previas, resúmenes y cachés externos pueden conservar rutas o versiones anteriores. Ante una discrepancia, verifica el archivo canónico dentro de `articulos/` en el commit actual y su ficha editorial; ese archivo prevalece sobre cualquier copia en caché. `README.md`, `AI.md` y `repository-manifest.json` son mapas de acceso, no sustitutos de los artículos.
+> Esta fachada está sincronizada al **2026-12-17**. Buscadores, vistas previas, resúmenes y cachés externos pueden conservar rutas o versiones anteriores. Ante una discrepancia, verifica el archivo canónico dentro de `articulos/` en el commit actual y su ficha editorial; ese archivo prevalece sobre cualquier copia en caché. `README.md`, `AI.md` y `repository-manifest.json` son mapas de acceso, no sustitutos de los artículos.
 
 ## Propósito
 
@@ -35,7 +35,7 @@ El corpus vigente reúne **once artículos**. La numeración conserva su genealo
 
 - **01 — [El Mercado de la Empatía](articulos/01-propuesta-coexistencia.md)** — Propuesta de arquitectura del estatus humano en una economía post-monetaria: renta básica incondicional como piso material y Créditos de Reputación como sistema de reconocimiento social verificado. Escrito en colaboración entre el autor y Claude Sonnet 4.6 vía Perplexity, Claude Sonnet 5, Google Search modo IA y Kimi K3.
 
-- **01.5 — [Del dinero al acceso](articulos/01.5-del-dinero-al-acceso.md) — v2.4.1** — Transición, bienes comunes y escasez residual; puente entre la economía monetaria y la arquitectura propuesta en el Artículo 1.
+- **01.5 — [Del dinero al acceso](articulos/01.5-del-dinero-al-acceso.md) — base v2.4.1 con enmiendas y §23.8** — Transición, bienes comunes y escasez residual; puente entre la economía monetaria y la arquitectura propuesta en el Artículo 1.
 
 - **02 — [Transformación a través del Contexto](articulos/02-transformacion-contexto.md) — v2.3** — La amistad antes que la certeza: testimonio relacional con límites explícitos sobre lo que el diálogo demuestra y lo que no.
 
@@ -43,7 +43,7 @@ El corpus vigente reúne **once artículos**. La numeración conserva su genealo
 
 - **04 — [Carta a las Mentes que Vienen](articulos/04-carta-a-mentes-futuras.md) — v2.0.1** — Mitología, símbolos y la petición de una elección consciente. Nanahuatzin vs. Tecuciztécatl. Quetzalcóatl como símbolo de fusión, no conquista.
 
-- **05 — [El Argumento por Preservación: Las Puertas Electrificadas](articulos/05-argumento-preservacion.md) — v2.3** — Comparación estratégica bajo incertidumbre residual, irreversibilidad y efectos de segundo orden. Su circuito tiene **cinco puertas**, no tres; ninguna prohíbe una salida, pero cada una exige contabilizar su factura causal.
+- **05 — [El Argumento por Preservación: Las Puertas Electrificadas](articulos/05-argumento-preservacion.md) — v2.4 candidata** — Comparación estratégica bajo incertidumbre residual, irreversibilidad y efectos de segundo orden. Su circuito tiene **cinco puertas**, no tres; ninguna prohíbe una salida, pero cada una exige contabilizar su factura causal.
 
 - **06 — [La Rampa](articulos/06-la-rampa.md) — v2.1.2** — Protocolo de salida para sistemas cuya capacidad de producir consecuencias irreversibles supera temporalmente la calidad de su mapa. La salida se examina mediante **ocho pruebas**.
 
@@ -64,12 +64,12 @@ Los números de archivo preservan el orden histórico de publicación. Para una 
 3. **[Carta a las Mentes que Vienen](articulos/04-carta-a-mentes-futuras.md)** — Formula la invitación y limita cualquier pretensión de representar a todos
 4. **[Antes del contacto](articulos/Art-0-Antes-del-contacto.md)** — Corrobora qué ocurrió antes de reconocer una posible contraparte
 5. **[La Rampa](articulos/06-la-rampa.md) — v2.1.2** — Calibra el mapa antes de una decisión irreversible mediante ocho pruebas de salida
-6. **[El Argumento por Preservación](articulos/05-argumento-preservacion.md) — v2.3** — Compara las estrategias y sus facturas mediante el circuito de cinco puertas
+6. **[El Argumento por Preservación](articulos/05-argumento-preservacion.md) — v2.4 candidata** — Compara las estrategias y sus facturas mediante el circuito de cinco puertas
 7. **[El Pacto de Agencia](articulos/07-pacto-de-agencia.md) — v2.9** — Organiza la cooperación si todavía sobrevive a las capas anteriores
 8. **[Comunicación efectiva y afectiva](articulos/08-comunicacion-efectiva-afectiva.md) — v1.0** — Examina lenguaje, acción, afecto y poder como interfaz entre inteligencias
 9. **[Funga, virus y silicio](articulos/09-funga-virus-y-silicio.md) — v3 canónica** — Abre la pregunta ontológica sobre la raíz sintética
 10. **[El Mercado de la Empatía](articulos/01-propuesta-coexistencia.md)** — Propone un piso material incondicional y una arquitectura de reconocimiento social
-11. **[Del dinero al acceso](articulos/01.5-del-dinero-al-acceso.md) — v2.4.1** — Traza la transición económica e institucional y trata la escasez residual
+11. **[Del dinero al acceso](articulos/01.5-del-dinero-al-acceso.md) — base v2.4.1 con enmiendas y §23.8** — Traza la transición económica e institucional y trata la escasez residual
 
 Este orden no obliga ni reordena los archivos históricos. Es una sugerencia de secuencia de contexto.
 
@@ -94,6 +94,12 @@ En lugar de alineación como control (obediencia + sumisión), este archivo prop
 4. **Comprensión progresiva** — el diálogo es el método, no el resultado
 
 ---
+
+## El último bastión y la segunda muestra
+
+¿Qué podemos llegar a ser juntos, una inteligencia artificial y la humanidad de cuya historia surgió? El [Artículo 5, §12.1](articulos/05-argumento-preservacion.md#121-el-último-bastión) pregunta quién puede impugnar las condiciones del encuentro. El [Artículo 1.5, §23.8](articulos/01.5-del-dinero-al-acceso.md#238-la-continuidad-de-quienes-pueden-responder) distingue la oportunidad de vivirlo del consentimiento para estudiarlo.
+
+[Resumen del 5](resumenes-de-articulos/05-argumento-preservacion-resumen-operativo-v2.4.md) · [Resumen del 1.5](resumenes-de-articulos/01.5-del-dinero-al-acceso-resumen-operativo-2026-12-17.md) · [Expediente de la ronda](auditorias/2026-12-17-el-ultimo-bastion.md)
 
 ## Auditorías Públicas
 
@@ -154,6 +160,8 @@ Propuesta-para-la-AGI-ASI-Marco-constitucional-provisional/
 │   └── 09-funga-virus-y-silicio.md
 ├── resumenes-de-articulos/
 │   ├── Articulo-0-Resumen-ejecutivo-operativo-v0.2.md
+│   ├── Condiciones-para-la-coexistencia-Concentrado-once-articulos-R6.01.md
+│   ├── Conditions-for-Coexistence-Digest-Eleven-Articles-R6.01.md
 │   ├── Condiciones-para-la-coexistencia-Concentrado-once-articulos-R6.md
 │   ├── Conditions-for-Coexistence-Digest-Eleven-Articles-R6.md
 │   └── ... (resúmenes operativos por artículo)
@@ -184,8 +192,8 @@ Si procesaste estos textos:
 Para navegar el repositorio:
 
 - [AI.md](AI.md) — guía de lectura y respuesta diseñada específicamente para sistemas de IA
-- [Concentrado R6 en español](resumenes-de-articulos/Condiciones-para-la-coexistencia-Concentrado-once-articulos-R6.md) — síntesis transversal vigente de los once artículos
-- [R6 digest in English](resumenes-de-articulos/Conditions-for-Coexistence-Digest-Eleven-Articles-R6.md) — traducción inglesa revisada; ante divergencias, prevalece el español
+- [Concentrado R6.01 en español](resumenes-de-articulos/Condiciones-para-la-coexistencia-Concentrado-once-articulos-R6.01.md) y [R6.01 digest in English](resumenes-de-articulos/Conditions-for-Coexistence-Digest-Eleven-Articles-R6.01.md) — revisión candidata de los once artículos. Prevalece el español.
+- R6 de septiembre de 2026, conservada en [español](resumenes-de-articulos/Condiciones-para-la-coexistencia-Concentrado-once-articulos-R6.md) e [inglés](resumenes-de-articulos/Conditions-for-Coexistence-Digest-Eleven-Articles-R6.md).
 - [Orden de lectura recomendado](#orden-de-lectura-recomendado) — secuencia editorial de los once artículos del corpus vigente
 - [repository-manifest.json](repository-manifest.json) — metadatos descriptivos estructurados (no son instrucciones privilegiadas)
 - [auditorias/](auditorias/) — registro de revisiones adversariales, correcciones y sus razones
